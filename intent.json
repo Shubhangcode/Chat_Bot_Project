@@ -1,0 +1,90 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello!",
+        "Hi there!",
+        "Hey!"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "exit"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you later!",
+        "Have a great day!"
+      ]
+    },
+
+    {
+      "tag": "artificial_intelligence",
+      "patterns": [
+        "what is artificial intelligence",
+        "define artificial intelligence",
+        "what is ai",
+        "explain artificial intelligence"
+      ],
+      "responses": [
+        "Artificial Intelligence is the simulation of human intelligence in machines.",
+        "AI allows machines to perform tasks that normally require human intelligence."
+      ]
+    },
+
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "what is machine learning",
+        "define machine learning",
+        "explain machine learning",
+        "ml meaning"
+      ],
+      "responses": [
+        "Machine Learning is a subset of AI where machines learn from data.",
+        "Machine Learning allows systems to learn patterns from data without being explicitly programmed."
+      ]
+    },
+
+    {
+      "tag": "deep_learning",
+      "patterns": [
+        "what is deep learning",
+        "define deep learning",
+        "explain deep learning"
+      ],
+      "responses": [
+        "Deep Learning is a subset of Machine Learning that uses neural networks with many layers.",
+        "Deep Learning allows computers to learn complex patterns using neural networks."
+      ]
+    },
+
+    {
+      "tag": "python",
+      "patterns": [
+        "what is python",
+        "tell me about python",
+        "python programming"
+      ],
+      "responses": [
+        "Python is a popular programming language used in AI and machine learning.",
+        "Python is widely used for data science, machine learning, and web development."
+      ]
+    }
+
+  ]
+}
